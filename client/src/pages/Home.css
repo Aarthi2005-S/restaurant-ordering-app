@@ -1,0 +1,141 @@
+.home {
+  padding: 0 1.25rem 2rem;
+}
+
+.home__hero {
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto 2.5rem;
+  padding: 2.5rem 1.75rem;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1a0f0a 0%, #3d2010 40%, #ff6b00 160%);
+  color: #fff;
+  overflow: hidden;
+}
+
+.home__hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 36rem;
+}
+
+.home__eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.home__title {
+  margin: 0 0 1rem;
+  font-size: clamp(1.65rem, 4vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.home__lead {
+  margin: 0 0 1.5rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.92;
+}
+
+.home__cta {
+  display: inline-block;
+  padding: 0.85rem 1.75rem;
+  background: #fff;
+  color: #ff6b00;
+  font-weight: 800;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.home__cta:hover {
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.25);
+}
+
+.home__cta:active {
+  transform: scale(0.98);
+}
+
+.home__pattern {
+  position: absolute;
+  right: -20%;
+  top: -30%;
+  width: 70%;
+  height: 160%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 55%);
+  pointer-events: none;
+}
+
+.home__stats {
+  max-width: 1100px;
+  margin: 0 auto 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .home__stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+.home__stat {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.35rem 1.25rem;
+  text-align: center;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.home__stat-num {
+  display: block;
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #ff6b00;
+  letter-spacing: -0.02em;
+}
+
+.home__stat-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.home__teaser {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.75rem;
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #eee;
+}
+
+.home__h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.home__p {
+  margin: 0 0 1rem;
+  color: #555;
+  line-height: 1.55;
+}
+
+.home__link {
+  font-weight: 700;
+  color: #ff6b00;
+  text-decoration: none;
+}
+
+.home__link:hover {
+  text-decoration: underline;
+}

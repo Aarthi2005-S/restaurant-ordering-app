@@ -1,0 +1,43 @@
+.cats {
+  margin-bottom: 1.5rem;
+}
+
+.cats__label {
+  margin: 0 0 0.6rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.cats__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.cats__btn {
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 2px solid #e8e8e8;
+  background: #fff;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, color 0.15s, transform 0.1s;
+}
+
+.cats__btn:hover {
+  border-color: #ff6b00;
+  color: #ff6b00;
+}
+
+.cats__btn:active {
+  transform: scale(0.97);
+}
+
+.cats__btn--on {
+  background: #ff6b00;
+  border-color: #ff6b00;
+  color: #fff;
+}

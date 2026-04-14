@@ -1,0 +1,73 @@
+.branches__head {
+  margin-bottom: 1.5rem;
+}
+
+.branches__title {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.5rem, 3vw, 1.85rem);
+  font-weight: 800;
+}
+
+.branches__sub {
+  margin: 0;
+  color: #555;
+  max-width: 40rem;
+  line-height: 1.55;
+}
+
+.branches__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.branches__card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.35rem;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.branches__card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.branches__city {
+  margin: 0 0 0.65rem;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #ff6b00;
+}
+
+.branches__addr {
+  margin: 0 0 1rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+.branches__row {
+  margin: 0.35rem 0 0;
+  font-size: 0.88rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: #333;
+}
+
+.branches__row a {
+  color: #0a0a0a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.branches__row a:hover {
+  color: #ff6b00;
+}
+
+.branches__icon {
+  font-size: 1rem;
+}

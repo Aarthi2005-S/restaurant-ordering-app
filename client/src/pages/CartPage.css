@@ -1,0 +1,135 @@
+.cart-page__title {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.5rem, 3vw, 1.85rem);
+  font-weight: 800;
+}
+
+.cart-page__sub {
+  margin: 0 0 1.25rem;
+  font-size: 0.88rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.cart-page__sub code {
+  background: #f0f0f0;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+.cart-page__box {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 1.25rem 1.35rem;
+  margin-bottom: 1.25rem;
+}
+
+.cart-page__form-section {
+  padding-bottom: 1.5rem;
+}
+
+.cart-page__h2 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.cart-page__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cart-page__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.cart-page__field span {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+.cart-page__input {
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  border: 2px solid #e5e5e5;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.cart-page__input:focus {
+  outline: none;
+  border-color: #ff6b00;
+  box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.15);
+}
+
+.cart-page__input--err {
+  border-color: #c62828;
+}
+
+.cart-page__field small {
+  color: #c62828;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.cart-page__api-err {
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  background: #fff3e0;
+  color: #e65100;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.cart-page__submit {
+  margin-top: 0.25rem;
+  padding: 0.95rem 1.25rem;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff6b00, #e65f00);
+  color: #fff;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.12s, opacity 0.15s;
+}
+
+.cart-page__submit:hover:not(:disabled) {
+  opacity: 0.95;
+}
+
+.cart-page__submit:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+.cart-page__submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.cart-page__submit--ok {
+  background: #2e7d32;
+}
+
+.cart-page__back {
+  margin: 1.5rem 0 0;
+}
+
+.cart-page__back a {
+  color: #ff6b00;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cart-page__back a:hover {
+  text-decoration: underline;
+}

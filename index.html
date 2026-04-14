@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpiceRoute — Order Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-transition" id="pageTransition" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark">SR</span>
+        <span class="logo__text">SpiceRoute</span>
+      </a>
+      <p class="tagline">Fresh food, fast delivery</p>
+      <button type="button" class="cart-toggle" id="cartToggle" aria-expanded="false" aria-controls="cartPanel">
+        <span class="cart-toggle__icon">🛒</span>
+        <span class="cart-toggle__label">Cart</span>
+        <span class="cart-toggle__count" id="cartBadge" data-count="0">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="main" id="mainContent">
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">What are you craving?</h1>
+        <p class="hero__subtitle">Pick a category and explore our chef’s picks.</p>
+      </div>
+    </section>
+
+    <nav class="categories" aria-label="Menu categories">
+      <div class="categories__track" id="categoryTrack">
+        <button type="button" class="category-pill is-active" data-category="all">All</button>
+        <button type="button" class="category-pill" data-category="food">Food</button>
+        <button type="button" class="category-pill" data-category="breakfast">Breakfast</button>
+        <button type="button" class="category-pill" data-category="dessert">Dessert</button>
+        <button type="button" class="category-pill" data-category="juice">Juice</button>
+      </div>
+    </nav>
+
+    <section class="menu-section">
+      <h2 class="menu-section__title">Menu</h2>
+      <div class="menu-grid" id="menuGrid" role="list"></div>
+    </section>
+
+    <section class="order-section" id="orderSection">
+      <h2 class="order-section__title">Place your order</h2>
+      <form class="order-form" id="orderForm" novalidate>
+        <div class="order-form__row">
+          <label class="field">
+            <span class="field__label">Full name</span>
+            <input type="text" name="name" class="field__input" placeholder="Jane Doe" required autocomplete="name" />
+          </label>
+        </div>
+        <div class="order-form__row order-form__row--2">
+          <label class="field">
+            <span class="field__label">Phone</span>
+            <input type="tel" name="phone" class="field__input" placeholder="+1 234 567 8900" required autocomplete="tel" />
+          </label>
+          <label class="field">
+            <span class="field__label">Address</span>
+            <input type="text" name="address" class="field__input" placeholder="Street, city" required autocomplete="street-address" />
+          </label>
+        </div>
+        <label class="field">
+          <span class="field__label">Notes (optional)</span>
+          <textarea name="notes" class="field__input field__input--textarea" rows="2" placeholder="Allergies, gate code…"></textarea>
+        </label>
+        <p class="order-form__hint" id="orderCartHint" hidden>Add at least one item to your cart before confirming.</p>
+        <button type="submit" class="btn btn--primary btn--submit" id="orderSubmit">
+          <span class="btn__text">Confirm order</span>
+          <span class="btn__success" aria-hidden="true">
+            <svg class="btn__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-panel__backdrop" id="cartBackdrop"></div>
+    <div class="cart-panel__sheet">
+      <div class="cart-panel__header">
+        <h2 class="cart-panel__title">Your cart</h2>
+        <button type="button" class="cart-panel__close" id="cartClose" aria-label="Close cart">×</button>
+      </div>
+      <ul class="cart-list" id="cartList"></ul>
+      <div class="cart-panel__footer">
+        <div class="cart-total">
+          <span class="cart-total__label">Total</span>
+          <span class="cart-total__value" id="cartTotalDisplay"><span class="cart-total__inner">$0.00</span></span>
+        </div>
+        <p class="cart-panel__hint">Review details below and tap confirm.</p>
+      </div>
+    </div>
+  </aside>
+
+  <template id="menuCardTemplate">
+    <article class="menu-card" role="listitem" data-item-id="">
+      <div class="menu-card__media">
+        <div class="menu-card__skeleton" aria-hidden="true"></div>
+        <img class="menu-card__img" src="" alt="" loading="lazy" />
+      </div>
+      <div class="menu-card__body">
+        <h3 class="menu-card__name"></h3>
+        <p class="menu-card__desc"></p>
+        <div class="menu-card__footer">
+          <span class="menu-card__price"></span>
+          <button type="button" class="btn btn--small add-btn">Add</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

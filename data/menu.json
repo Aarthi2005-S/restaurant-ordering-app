@@ -1,0 +1,83 @@
+[
+  {
+    "id": "1",
+    "name": "Chicken Mandhi (Full)",
+    "desc": "Slow-cooked basmati with spiced chicken, served with yogurt dip and salad.",
+    "price": 320,
+    "category": "mandhi",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.3Pp9aiyp2YiBZuiDEXGp3AHaE9?pid=Api&rs=1&c=1&qlt=95&w=164&h=110"
+  },
+  {
+    "id": "2",
+    "name": "Mutton Mandhi",
+    "desc": "Tender mutton on fragrant rice - house spice blend, mild heat.",
+    "price": 380,
+    "category": "mandhi",
+    "image":"https://th.bing.com/th/id/OIP.abFECxaIN8XmiiB4gy4XEQHaEK?w=177&h=150&c=6&o=7&dpr=1.3&pid=1.7&rm=3"
+
+  },
+  {
+    "id": "3",
+    "name": "Arabic Shawarma Roll",
+    "desc": "Charcoal-grilled chicken, garlic toum, pickles, wrapped in saj bread.",
+    "price": 149,
+    "category": "shawarma",
+    "image": "https://th.bing.com/th/id/OIP.54H7cFwCZ16yDWwWuOAz1wHaEK?w=323&h=182&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+  },
+  {
+    "id": "4",
+    "name": "Shawarma Plate",
+    "desc": "Sliced shawarma, fries, hummus, and warm kuboos.",
+    "price": 229,
+    "category": "shawarma",
+    "image": "https://th.bing.com/th/id/OIP.jjKHg-2EoirLuudmFvJ-rQHaLH?w=115&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+  },
+  {
+    "id": "5",
+    "name": "BBQ Chicken Skewers",
+    "desc": "Marinated overnight, grilled over charcoal, served with garlic sauce.",
+    "price": 260,
+    "category": "bbq",
+    "image":"https://th.bing.com/th/id/OSK.a096eb81abd6c08baf2a44256ae4d762?w=424&h=424&c=7&rs=1&qlt=90&o=6&dpr=1.3&pid=16.1"
+  },
+  {
+    "id": "6",
+    "name": "Mixed Grill Platter",
+    "desc": "Chicken, kofta, and lamb chunks with rice and grilled veggies.",
+    "price": 449,
+    "category": "bbq",
+    "image": "https://th.bing.com/th/id/OSK.cffe7af8c87566cc8d77a95ddff3887c?w=424&h=424&c=7&rs=1&qlt=90&o=6&dpr=1.3&pid=16.1"
+  },
+  {
+    "id": "7",
+    "name": "Kunafa (Cheese)",
+    "desc": "Crispy kataifi, sweet syrup, stretchy cheese — baked to order.",
+    "price": 189,
+    "category": "dessert",
+    "image": "https://th.bing.com/th/id/OIP.jclSw5Gnooy8HYNt_XCwJAHaFS?w=267&h=191&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+  },
+  {
+    "id": "8",
+    "name": "Baklava Box",
+    "desc": "Layers of filo, nuts, and honey — 4 pieces.",
+    "price": 159,
+    "category": "dessert",
+    "image": "https://th.bing.com/th/id/OIP.PrX3io_BG0t3EuUs6eBxeQHaFC?w=194&h=150&c=6&o=7&dpr=1.3&pid=1.7&rm=3"
+  },
+  {
+    "id": "9",
+    "name": "Fresh Lime Mint",
+    "desc": "Chilled lime, mint, and a touch of rose.",
+    "price": 69,
+    "category": "juice",
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600"
+  },
+  {
+    "id": "10",
+    "name": "Mango Laban",
+    "desc": "Yogurt drink blended with ripe mango.",
+    "price": 89,
+    "category": "juice",
+    "image": "https://th.bing.com/th/id/OIP.yyFp6MrHL03YDXc0yKFl7gHaHa?w=172&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+  }
+]

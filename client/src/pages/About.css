@@ -1,0 +1,110 @@
+.page-pad {
+  padding: 1.25rem 1.25rem 2.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about__head {
+  margin-bottom: 2rem;
+}
+
+.about__title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.about__intro {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #444;
+}
+
+.about__section {
+  margin-bottom: 2rem;
+}
+
+.about__section p {
+  margin: 0 0 1rem;
+  line-height: 1.65;
+  color: #333;
+}
+
+.about__h2 {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.about__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.about__card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.35rem;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.about__avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff6b00, #e65f00);
+  color: #fff;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1rem;
+}
+
+.about__name {
+  margin: 0 0 0.2rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.about__role {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ff6b00;
+}
+
+.about__text {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #555;
+}
+
+.about__banner {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.25rem 1.35rem;
+  border-radius: 14px;
+  background: #0a0a0a;
+  color: #f0f0f0;
+  line-height: 1.55;
+}
+
+.about__banner-icon {
+  color: #ff6b00;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.about__banner p {
+  margin: 0;
+}
+
+.about__banner strong {
+  color: #fff;
+}

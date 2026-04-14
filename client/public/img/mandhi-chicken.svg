@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6b2d0a"/>
+      <stop offset="100%" style="stop-color:#c45c28"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#a)"/>
+  <text x="300" y="230" text-anchor="middle" fill="#fff" font-size="28" font-family="Georgia,serif">Chicken Mandhi</text>
+</svg>
